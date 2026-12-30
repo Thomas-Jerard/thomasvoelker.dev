@@ -34,16 +34,33 @@ export function SiteFooter() {
             ))}
           </ul>
         </div>
-        <p className="mt-10 border-t border-border pt-6 text-sm text-muted">
-          © {new Date().getFullYear()} {site.fullName} · {site.location} ·{" "}
-          <a href={`mailto:${site.email}`} className="text-fg hover:text-muted">
-            {site.email}
+        <div className="mt-10 flex flex-col gap-4 border-t border-border pt-6 sm:flex-row sm:items-center sm:justify-between">
+          <p className="text-sm text-muted">
+            © {new Date().getFullYear()} {site.fullName} · {site.location} ·{" "}
+            <a href={`mailto:${site.email}`} className="text-fg hover:text-muted">
+              {site.email}
+            </a>
+            {" · "}
+            <a href={`tel:${site.agent.phone}`} className="text-fg hover:text-muted">
+              Sara {site.agent.display}
+            </a>
+          </p>
+          <a
+            href="https://orilo.io/"
+            target="_blank"
+            rel="noreferrer"
+            className="inline-flex items-center gap-2.5 text-sm text-muted no-underline hover:text-fg"
+          >
+            <img
+              src="/images/brand/orilo-mark.png"
+              alt=""
+              width={28}
+              height={28}
+              className="h-7 w-7 shrink-0 object-contain"
+            />
+            Website by Orilo
           </a>
-          {" · "}
-          <a href={`tel:${site.agent.phone}`} className="text-fg hover:text-muted">
-            Sara {site.agent.display}
-          </a>
-        </p>
+        </div>
       </div>
     </footer>
   );
