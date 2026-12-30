@@ -13,7 +13,7 @@ const body = `# Thomas Voelker
 Founder-led, agent-backed studio for design, websites, and marketing, under 7homais Limited. Live work: web design and development, brand and content, search and conversion, business systems. Social media and paid advertising are planned.
 Live: https://orilo.io/
 
-Client work (not this site): Reinforce Gym, Prime Stretch, Pevarnik Bros.
+Client work (not this site): Reinforce Gym, BizCrete, Pevarnik Bros.
 
 ## Cozzo
 

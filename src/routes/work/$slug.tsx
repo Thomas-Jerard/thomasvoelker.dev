@@ -1,4 +1,4 @@
-import { createFileRoute, notFound } from "@tanstack/react-router";
+import { createFileRoute, notFound, redirect } from "@tanstack/react-router";
 import { ArrowUpRight } from "lucide-react";
 import { JsonLd } from "@/components/json-ld";
 import { WorkNav } from "@/components/work-nav";
@@ -22,7 +22,9 @@ export const Route = createFileRoute("/work/$slug")({
     if (params.slug === "orilo") return { kind: "orilo" as const };
     if (params.slug === "cozzo") return { kind: "cozzo" as const };
     if (params.slug === "connective-fitness") return { kind: "app" as const };
-    const client = featuredClients.find((c) => c.slug === params.slug);
+    if (params.slug === "prime-stretch") {
+      throw redirect({ to: "/work/$slug", params: { slug: "bizcrete" } });
+    }
     if (!client) throw notFound();
     return { kind: "client" as const, client };
   },

@@ -102,11 +102,11 @@ export const featuredClients = [
     blurb: "A 24/7 gym in Latrobe. Equipment, classes, and memberships.",
   },
   {
-    slug: "prime-stretch",
-    name: "Prime Stretch",
-    url: "https://primestretchpa.com/",
-    image: "/images/projects/prime-stretch.webp?v=20251230",
-    blurb: "Assisted stretching and therapeutic bodywork.",
+    slug: "bizcrete",
+    name: "BizCrete",
+    url: "https://bizcretellc.com/",
+    image: "/images/projects/bizcrete.webp?v=20251230",
+    blurb: "Residential and commercial concrete in North Royalton, Ohio.",
   },
   {
     slug: "pevarnik",
