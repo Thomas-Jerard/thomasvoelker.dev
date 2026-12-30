@@ -37,7 +37,7 @@ html.light {
   --color-button-fg: #f4f4f1;
 }
 
-html.light .logo-belt img[src$="orilo.svg"] {
+html.light .logo-belt img[src*="orilo-mark"] {
   filter: none;
 }
 html.light .groundhog img[src*="grok"] {
@@ -643,11 +643,14 @@ html.light .work-slide-icon img {
   max-width: 7.5rem;
   object-fit: contain;
 }
-.logo-belt-link img[src*="orilo"],
 .logo-belt-link img[src*="cozzo"],
 .logo-belt-link img[src*="mercor"],
 .logo-belt-link img[src*="capstone"] {
   height: 34px;
+}
+.logo-belt-link img[src*="orilo"] {
+  height: 46px;
+  max-width: none;
 }
 
 .groundhog-row {

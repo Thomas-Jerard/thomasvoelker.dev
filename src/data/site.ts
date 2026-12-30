@@ -64,7 +64,7 @@ export const cozzoVenture = {
 } as const;
 
 export const workplaces = [
-  { id: "orilo", name: "Orilo", href: "https://orilo.io/", logo: "/images/brand/orilo.svg" },
+  { id: "orilo", name: "Orilo", href: "https://orilo.io/", logo: "/images/brand/orilo-mark.png" },
   { id: "cozzo", name: "Cozzo", href: "https://cozzo.io/", logo: "/images/brand/cozzo.svg" },
   { id: "mercor", name: "Mercor", href: "https://www.mercor.com/", logo: "/images/logos/mercor.webp" },
   { id: "upmc", name: "UPMC", href: "https://www.upmc.com/", logo: "/images/logos/upmc.png" },
@@ -89,7 +89,7 @@ export const featuredVenture = {
   summary:
     "My company. Marketing strategy, web design, and search and campaign planning for businesses that want the work handled. Founder-led, and built with agents.",
   href: "https://orilo.io/",
-  image: "/images/projects/orilo-live.webp",
+  image: "/images/projects/orilo-live.webp?v=20251230",
   live: true,
 };
 
@@ -98,22 +98,22 @@ export const featuredClients = [
     slug: "reinforce-gym",
     name: "Reinforce Gym",
     url: "https://www.reinforcegym.com/",
-    image: "/images/projects/reinforce.webp",
-    blurb: "A 24/7 gym site displaying amenities and features.",
+    image: "/images/projects/reinforce.webp?v=20251230",
+    blurb: "A 24/7 gym in Latrobe. Equipment, classes, and memberships.",
   },
   {
     slug: "prime-stretch",
     name: "Prime Stretch",
     url: "https://primestretchpa.com/",
-    image: "/images/projects/prime-stretch.webp",
-    blurb: "A site displaying a rehabilitation and physical support studio.",
+    image: "/images/projects/prime-stretch.webp?v=20251230",
+    blurb: "Assisted stretching and therapeutic bodywork.",
   },
   {
     slug: "pevarnik",
     name: "Pevarnik Bros.",
     url: "https://pevarnik.com/",
-    image: "/images/projects/pevarnik.webp",
-    blurb: "A contractor site resembling professional commercial work.",
+    image: "/images/projects/pevarnik.webp?v=20251230",
+    blurb: "Commercial power services, from estimate to the field.",
   },
 ] as const;
 
