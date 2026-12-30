@@ -634,7 +634,7 @@ html.light .work-slide-icon img {
   display: flex;
   align-items: center;
   justify-content: center;
-  height: 2.15rem;
+  height: 48px;
   flex: none;
 }
 .logo-mark {
@@ -649,8 +649,10 @@ html.light .work-slide-icon img {
   height: 34px;
 }
 .logo-belt-link img[src*="orilo"] {
-  height: 46px;
+  height: 44px;
+  width: 44px;
   max-width: none;
+  object-fit: contain;
 }
 
 .groundhog-row {
