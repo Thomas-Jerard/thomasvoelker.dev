@@ -110,7 +110,7 @@ function CozzoChapter() {
   return (
     <section id="cozzo" className="border-t border-border py-16 md:py-24">
       <div className="page-wrap">
-        <SectionHeading index="01" label="Venture" title="Cozzo is how I compare voice AI." />
+        <SectionHeading index="01" label="Venture" title="Cozzo maps and compares AI voice." />
         <p className="mt-6 max-w-2xl text-lg text-fg">{cozzoVenture.blurb}</p>
         <p className="mt-3 max-w-2xl text-sm leading-relaxed text-muted md:text-base">{cozzoVenture.why}</p>
         <a
@@ -161,7 +161,7 @@ function OriloChapter() {
         <p className="mt-8 max-w-2xl text-sm leading-relaxed text-muted md:text-base">
           {site.orilo.pitch}
         </p>
-        <ul className="mt-8 grid grid-cols-2 gap-5 lg:grid-cols-4">
+        <ul className="mt-8 grid grid-cols-2 gap-5 lg:grid-cols-3">
           {oriloServices.map((item) => (
             <li key={item.title}>
               <p className="text-sm font-medium text-fg">{item.title}</p>
@@ -196,7 +196,7 @@ function ClientWork() {
           </h2>
         </header>
         <p className="mt-4 max-w-xl text-sm text-muted md:text-base">
-          These are client businesses. Orilo designed, launched, and looks after the sites.
+          These are client businesses. Orilo designed and built the sites.
         </p>
         <div className="mt-10">
           <StudioCarousel />

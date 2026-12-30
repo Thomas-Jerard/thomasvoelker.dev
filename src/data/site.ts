@@ -15,9 +15,9 @@ export const site = {
   availability: "Available for select projects",
   headline: "I build cool stuff with AI",
   tagline:
-    "I run Orilo, a revenue-generating business built on agentic workflows, and I'm building Cozzo, which audits AI voice agents for quality and security. As the new organizer of AI Tinkerers Pittsburgh, I aim to host meetups and demo days to establish a like-minded AI community to the city.",
+    "I run Orilo, a revenue-generating business for design, websites, and marketing, built on agentic workflows, and I'm building Cozzo, which compares and benchmarks AI voice agents. As the new organizer of AI Tinkerers Pittsburgh, I aim to host meetups and demo days to establish a like-minded AI community to the city.",
   description:
-    "Thomas Voelker, founder of Orilo and Cozzo Labs LLC, Greater Pittsburgh. He leads a founder-led, agent-backed website studio and Cozzo, an independent voice-AI agent benchmark.",
+    "Thomas Voelker, founder of Orilo and Cozzo Labs LLC, Greater Pittsburgh. Orilo handles design, websites, and marketing. Cozzo compares and benchmarks AI voice agents.",
   portrait: {
     src: "/images/profile/thomas.jpg",
     webp: "/images/profile/thomas.webp",
@@ -34,7 +34,7 @@ export const site = {
     url: "https://orilo.io/",
     company: "7homais Limited",
     pitch:
-      "Founder-led and agent-backed. Design, upkeep, hosting, and SEO for businesses that need a real website—not another handoff. Client sites below are their businesses, shipped through the studio.",
+      "Your digital presence, handled. Marketing strategy, web design, and search and campaign planning. Founder-led and agent-backed.",
   },
   cozzo: {
     name: "Cozzo",
@@ -48,19 +48,18 @@ export const cozzoVenture = {
   slug: "cozzo",
   kicker: "Venture · Live",
   name: "Cozzo",
-  blurb: "Independent voice AI benchmarks and comparisons.",
+  blurb: "Independent benchmarks and comparisons for AI voice agents.",
   summary:
-    "Cozzo is an independent benchmark and comparison site for AI voice agents, built by Cozzo Labs LLC, the company I founded. It compares AI receptionists, voice agent platforms, text-to-speech, speech-to-text, and telephony, with prices linked to each vendor’s own page and no paid rankings.",
-  why: "Voice AI moves fast, and the price is split across per-minute rates, phone lines, and add-ons. Businesses were being sold demos instead of data. I wanted one place that shows what each option really costs and how it performs.",
+    "Cozzo is an independent benchmark and comparison site for AI voice agents, run by Cozzo Labs LLC. It compares voice agent platforms, AI receptionists, speech APIs, telephony providers, and voice models, with prices taken from each vendor’s own page and no paid rankings.",
+  why: "Voice AI moves fast, and the price is split across per-minute rates, phone lines, and add-ons. Businesses were being sold demos instead of data. Cozzo maps the field so the choice is based on cost and how a tool actually performs.",
   href: "https://cozzo.io/",
   features: [
-    { title: "Finder", body: "Five questions. The three tools that fit." },
+    { title: "Finder", body: "A few questions, then the three tools that fit." },
     { title: "Cost calculator", body: "The real monthly bill, not a per-minute rate." },
-    { title: "Side-by-side comparisons", body: "Price, billing, and fit, next to each other." },
-    { title: "Real-call benchmarks", body: "Timed on real phone calls." },
-    { title: "Auditing", body: "A review of the voice setup you already run." },
-    { title: "Affiliate program", body: "Disclosed referrals that pay when they convert." },
-    { title: "Brokerage", body: "As we expand, we intend to provide third party integration services." },
+    { title: "Side-by-side", body: "Price, billing, and fit, next to each other." },
+    { title: "Benchmarks", body: "Platforms timed on real phone calls." },
+    { title: "Price watch", body: "Vendor prices, checked against their own pages." },
+    { title: "Buyer's guides", body: "Shortlists by industry, from dental offices to dealerships." },
   ],
 } as const;
 
@@ -74,19 +73,21 @@ export const workplaces = [
 ] as const;
 
 export const oriloServices = [
-  { title: "Web design", body: "A site that looks like the business and works on a phone between jobs." },
-  { title: "Upkeep", body: "Bounded monthly changes so the site stays current without a ticket queue." },
-  { title: "Hosting", body: "Launch, hosting, and the unglamorous work of keeping it fast and up." },
-  { title: "SEO", body: "Pages, titles, and structure a customer—and a search engine—can actually use." },
+  { title: "Web design & development", body: "The site itself, designed and built." },
+  { title: "Brand & content", body: "The look and the words a business uses in public." },
+  { title: "Search & conversion", body: "Search and campaign planning so the work gets found." },
+  { title: "Business systems", body: "The tools behind the site, so the business can run on it." },
+  { title: "Social media", body: "Planned. Not a live service yet." },
+  { title: "Paid advertising", body: "Planned. Not a live service yet." },
 ] as const;
 
 export const featuredVenture = {
   slug: "orilo",
   kicker: "01 — Venture",
   name: "Orilo",
-  blurb: "Founder-led. Agent-backed. Websites that stay looked after.",
+  blurb: "Your digital presence, handled.",
   summary:
-    "My company. A managed website studio that designs, launches, hosts, and maintains sites for local businesses and creators—plus the SEO to help people find them.",
+    "My company. Marketing strategy, web design, and search and campaign planning for businesses that want the work handled. Founder-led, and built with agents.",
   href: "https://orilo.io/",
   image: "/images/projects/orilo-live.webp",
   live: true,
@@ -147,7 +148,7 @@ export const practice = [
     id: "cloud",
     title: "Cloud agents",
     brief: "Codex and cloud coding agents inside the studio.",
-    more: "The hands that help Orilo design, ship, and look after sites.",
+    more: "The hands that help Orilo design and ship the work.",
     hog: { name: "Codex", src: "/images/brand/codex.svg" },
   },
 ] as const;
@@ -168,9 +169,9 @@ export const about = {
   identity: "Thomas Jerard Voelker · Developer, founder of Orilo and Cozzo Labs LLC · Greater Pittsburgh",
   lead: "Developer, product builder, entrepreneur, and AI analyst. Currently building useful digital experiences and leading 7homais Limited, the company behind Orilo.",
   studio:
-    "When I founded Orilo, my goal was simple. Create a web design agency to help small businesses and creators build a reputable online presence without need for a large upfront deposit. The studio is founder-led and agent-backed, focusing on: design, upkeep, hosting, and SEO for our clients that need website help.",
+    "When I founded Orilo, the goal was a studio that handles a business's digital presence: marketing strategy, web design, and search and campaign planning. It is founder-led and agent-backed. The live work is design and development, brand and content, search and conversion, and business systems.",
   cozzo:
-    "I also founded Cozzo Labs LLC, the company behind Cozzo (cozzo.io): an independent benchmark and comparison site for AI voice agents and AI receptionists. Cozzo tests voice agent platforms on real phone calls and links every price to the vendor’s own page, so sponsors never change a ranking.",
+    "I also founded Cozzo Labs LLC, the company behind Cozzo (cozzo.io). It compares AI voice agents, AI receptionists, speech APIs, telephony providers, and voice models. Prices come from each vendor's own page, and a sponsor does not change a ranking.",
   path: "While building Orilo, I assist in post-training AI models for frontier labs. Before that, I worked in healthcare on a cardiac PCU at UPMC. Moreover, I have spent time in operations at ADP and Capstone Logistics.",
   product:
     "Independently, I am working on building connective software for gyms and their members. This software's capabilities are designed to help bridge the gap between large commercial gyms and smaller locally owned locations.",
@@ -210,14 +211,14 @@ export const companies = [
     name: "Orilo",
     status: "Operating",
     role: "Owner · Founder · CEO",
-    body: "A managed web studio creating and caring for high-quality websites for businesses and creators.",
+    body: "Design, websites, and marketing. Your digital presence, handled.",
     href: "https://orilo.io/",
   },
   {
     name: "Cozzo Labs LLC",
     status: "Operating",
     role: "Founder",
-    body: "The company behind Cozzo, an independent voice AI agent benchmark and comparison site.",
+    body: "The company behind Cozzo, an independent comparison and benchmark site for AI voice agents.",
     href: "https://cozzo.io/",
   },
 ] as const;

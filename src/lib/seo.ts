@@ -76,14 +76,14 @@ export const pages = {
   },
   orilo: {
     path: "/work/orilo",
-    title: "Orilo — Web Design & SEO Studio | Thomas Voelker",
+    title: "Orilo — Design, Websites, and Marketing | Thomas Voelker",
     description: featuredVenture.summary,
   },
   cozzo: {
     path: "/work/cozzo",
     title: "Cozzo — Voice AI Agent Benchmarks | Thomas Voelker, Founder of Cozzo Labs",
     description:
-      "Cozzo (cozzo.io) is an independent benchmark and comparison site for AI voice agents and AI receptionists, founded by Thomas Voelker of Cozzo Labs LLC.",
+      "Cozzo (cozzo.io) compares and benchmarks AI voice agents, AI receptionists, speech APIs, and voice models. Founded by Thomas Voelker of Cozzo Labs LLC. Vendor-sourced prices, no paid rankings.",
   },
   connective: {
     path: "/work/connective-fitness",
@@ -181,7 +181,7 @@ export function organizationJsonLd() {
     },
     areaServed: "United States",
     sameAs: ["https://www.linkedin.com/company/oriloio"],
-    knowsAbout: ["Web design", "Website hosting", "SEO", "Website maintenance"],
+    knowsAbout: ["Web design", "Brand", "Search", "Marketing"],
   };
 }
 
@@ -193,7 +193,7 @@ export function cozzoOrganizationJsonLd() {
     name: site.cozzo.company,
     alternateName: site.cozzo.name,
     url: site.cozzo.url,
-    description: "Cozzo Labs LLC runs Cozzo, an independent benchmark and comparison site for AI voice agents.",
+    description: "Cozzo Labs LLC runs Cozzo, an independent comparison and benchmark site for AI voice agents.",
     founder: { "@id": `${SITE_ORIGIN}/#person` },
     sameAs: [site.cozzo.x],
     knowsAbout: ["Voice AI", "AI voice agents", "AI receptionists", "Text-to-speech", "Speech-to-text"],

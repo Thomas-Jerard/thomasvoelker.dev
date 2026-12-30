@@ -18,7 +18,7 @@ export const Route = createRootRoute({
       {
         name: "description",
         content:
-          "Thomas Voelker, founder of Orilo, Greater Pittsburgh. He leads a founder-led, agent-backed website studio.",
+          "Thomas Voelker, founder of Orilo and Cozzo Labs LLC, Greater Pittsburgh. Orilo handles design, websites, and marketing. Cozzo compares and benchmarks AI voice agents.",
       },
       { name: "theme-color", content: "#050505" },
       { name: "author", content: "Thomas Jerard Voelker" },
